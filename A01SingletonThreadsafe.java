@@ -1,4 +1,4 @@
-package j.com.excersie;
+package j.com.excersie.thread;
 
 class Singleton{
 	private static volatile Singleton instance;

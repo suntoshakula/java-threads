@@ -1,4 +1,4 @@
-package j.com.excersie;
+package j.com.excersie.thread;
 class ThreadCreateRunnable implements Runnable {
     @Override
     public void run() {
