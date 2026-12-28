@@ -13,7 +13,7 @@ class MyThread2 extends Thread {
     }
 }
 
-public class ThreadMultiple {
+public class ThreadMultipleRun {
 
     public static void main(String args[]) {
         Thread myThread = new MyThread();
