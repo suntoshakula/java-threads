@@ -13,7 +13,7 @@ class Singleton{
 			synchronized (Singleton.class) {
 				
 				if(instance == null) {
-					return new Singleton();
+					instance =  new Singleton();
 				}				
 			}
 			
@@ -32,6 +32,7 @@ public class A01SingletonThreadsafe {
 		Singleton obj1 = Singleton.getInstance();
 		
 		System.out.println(obj == obj1);
+		System.out.println(obj.equals(obj1));
 		
 
 	}
