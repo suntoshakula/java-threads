@@ -22,6 +22,8 @@ class Singleton{
 	}
 }
 
+// Double-checked locking singleton
+
 public class A01SingletonThreadsafe {
 
 	public static void main(String[] args) {
