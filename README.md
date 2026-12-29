@@ -1,3 +1,5 @@
+
+```
 Main Thread
     |
     |-- Create Thread-1
@@ -16,3 +18,4 @@ Main Thread
     |-- join() both threads
     |
     |-- Print count = 2000
+```
