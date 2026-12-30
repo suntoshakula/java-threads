@@ -18,4 +18,18 @@ Main Thread
     |-- join() both threads
     |
     |-- Print count = 2000
+
+
+
+P II
+    Counter.class
+      [Class Lock]
+           |
+   -----------------
+   |               |
+  obj1            obj2
+[Object Lock]   [Object Lock]
+
+
 ```
+
