@@ -22,7 +22,8 @@ Main Thread
 
 
 P II
-    Counter.class
+    
+      Counter.class
       [Class Lock]
            |
    -----------------
