@@ -83,7 +83,9 @@ x Thread-1
 Main running
 s Thread-0
 
-
-
+Remember:
+- First Main running always prints first.
+- Second Main running can appear before or after the worker threads' print statements.
+- The order between t1 and t2 is not guaranteed.
 
 ```
