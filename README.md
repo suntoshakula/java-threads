@@ -34,3 +34,13 @@ P II
 
 ```
 
+
+
+`join()` is normally called when a thread is in the **RUNNABLE state** (started but not yet terminated).
+
+- **NEW:** `join()` returns immediately; the thread hasn't started.
+- **RUNNABLE:** Calling thread waits for the target thread to finish.
+- **TERMINATED:** `join()` returns immediately because the thread has finished.
+
+**Remember:** `join()` does not change the target thread's state. It makes the calling thread wait (usually in the `WAITING` state).
+
