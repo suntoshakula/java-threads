@@ -54,7 +54,7 @@ With static
 
 
 
-***`different output possible`
+***`different output possible`**
 ```
 System.out.println("Main running"); // 1
 
