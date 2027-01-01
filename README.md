@@ -51,3 +51,39 @@ With static
 - Only one count belongs to the class.
 - Both threads access and update the same counter.
 - Both threads contribute to the final value of 2000.
+
+
+
+***`different output possible`
+```
+System.out.println("Main running"); // 1
+
+t1.start();
+t2.start();
+
+System.out.println("Main running"); // 2
+
+Possible output 1
+Main running
+s Thread-0
+x Thread-1
+Main running
+
+
+Possible output 2
+Main running
+Main running
+x Thread-1
+s Thread-0
+
+
+Possible output 3
+Main running
+x Thread-1
+Main running
+s Thread-0
+
+
+
+
+```
