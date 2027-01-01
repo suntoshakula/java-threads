@@ -44,3 +44,5 @@ P II
 
 **Remember:** `join()` does not change the target thread's state. It makes the calling thread wait (usually in the `WAITING` state).
 
+join() means: Wait for another thread to finish before continuing execution.
+
