@@ -103,3 +103,18 @@ Remember:
 6. shutdown(): Stops accepting new tasks and shuts down the executor after existing tasks finish.
 
 ```
+
+***`join vs wait`**
+```
+1. `join()` is a method of the **Thread** class.
+2. `wait()` is a method of the **Object** class.
+3. `join()` makes one thread wait until another thread finishes.
+4. `wait()` makes a thread wait for notification or another wake-up condition.
+5. `join()` does not require a `synchronized` block.
+6. `wait()` must be called inside a `synchronized` block on the same object.
+7. `wait()` releases the object's monitor lock.
+8. `notify()` and `notifyAll()` can wake threads waiting on that object.
+9. After notification, a waiting thread must reacquire the monitor before continuing.
+10. Both methods can throw `InterruptedException`.
+
+```
