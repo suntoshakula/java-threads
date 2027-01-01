@@ -47,7 +47,7 @@ P II
 join() means: Wait for another thread to finish before continuing execution.
 
 
-***With static**
+***`with static`**
 - Only one count belongs to the class.
 - Both threads access and update the same counter.
 - Both threads contribute to the final value of 2000.
