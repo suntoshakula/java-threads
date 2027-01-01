@@ -48,10 +48,11 @@ join() means: Wait for another thread to finish before continuing execution.
 
 
 ***`with static`**
+```
 - Only one count belongs to the class.
 - Both threads access and update the same counter.
 - Both threads contribute to the final value of 2000.
-
+```
 
 
 ***`different output possible`**
@@ -87,5 +88,18 @@ Remember:
 - First Main running always prints first.
 - Second Main running can appear before or after the worker threads' print statements.
 - The order between t1 and t2 is not guaranteed.
+
+```
+
+
+
+***`Callable + ExecutorService + Future.`**
+```
+1. Callable: Defines a task that returns a value (10 + 20 = 30).
+2. ExecutorService: Creates and manages a worker thread.
+3. submit(): Submits the Callable task for execution.
+4. Future: Holds the result of the task.
+5. get(): Waits for the task to finish and retrieves the result.
+6. shutdown(): Stops accepting new tasks and shuts down the executor after existing tasks finish.
 
 ```
